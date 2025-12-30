@@ -1,0 +1,26 @@
+{
+  "name": "shuzhi-service-port",
+  "version": "2.0.0",
+  "description": "数智服务港 - 产业带企业的一站式数智化出海助手",
+  "scripts": {
+    "deploy:vercel": "vercel --prod",
+    "deploy:netlify": "netlify deploy --prod",
+    "deploy:github": "gh-pages -d .",
+    "deploy:all": "npm run deploy:vercel && npm run deploy:netlify"
+  },
+  "keywords": [
+    "website",
+    "deployment",
+    "static-site"
+  ],
+  "author": "",
+  "license": "MIT",
+  "devDependencies": {
+    "vercel": "^34.0.0",
+    "netlify-cli": "^17.0.0",
+    "gh-pages": "^6.0.0"
+  }
+}
+
+
+
